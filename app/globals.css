@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #122a1c;
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.card-img { border-radius: 4.75% / 3.5%; }
+
+.tapped { transform: rotate(90deg); }
+
+/* Smooth card scale on hover */
+.card-lift {
+  transition: transform 0.12s ease, z-index 0s;
+}
+.card-lift:hover {
+  transform: scale(1.1) translateY(-6px);
+  z-index: 50;
+  position: relative;
+}
+
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: #0d1f15; }
+::-webkit-scrollbar-thumb { background: #2d5a3d; border-radius: 3px; }
